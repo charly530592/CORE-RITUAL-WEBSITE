@@ -688,3 +688,76 @@ footer a {
     min-height: 420px;
   }
 }
+/* ===========================
+   CORE RITUAL - Responsive Fix
+   =========================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 110px;
+}
+
+header {
+  z-index: 999;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+
+  section {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  h1 {
+    font-size: clamp(42px, 12vw, 72px);
+    line-height: 0.95;
+  }
+
+  h2 {
+    font-size: clamp(32px, 8vw, 52px);
+    line-height: 1.05;
+  }
+
+  h3 {
+    font-size: 24px;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .grid,
+  [class*="grid-cols"] {
+    grid-template-columns: 1fr !important;
+    gap: 24px;
+  }
+
+  .flex {
+    flex-wrap: wrap;
+  }
+
+  button,
+  .button {
+    width: 100%;
+  }
+
+  .card,
+  [class*="rounded"] {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+}
